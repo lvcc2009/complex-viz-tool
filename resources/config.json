@@ -1,0 +1,22 @@
+{
+  "grid": {
+    "default_resolution": 500,
+    "x_range": [-2, 2],
+    "y_range": [-2, 2]
+  },
+  "coloring": {
+    "brightness_mapping": "log",
+    "saturation": 1.0
+  },
+  "contour": {
+    "phase_lines": 12,
+    "modulus_lines": 8
+  },
+  "animation": {
+    "default_frames": 60,
+    "c_range": [0.5, 2.0]
+  },
+  "path": {
+    "default_points": 500
+  }
+}

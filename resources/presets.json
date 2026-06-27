@@ -1,0 +1,8 @@
+{
+  "presets": [
+    {"name": "z²", "expr": "z**2", "desc": "经典平方映射"},
+    {"name": "exp(z)", "expr": "exp(z)", "desc": "指数函数"},
+    {"name": "1/z", "expr": "1/z", "desc": "极点与奇点观察"},
+    {"name": "z^c", "expr": "z**c", "desc": "含参幂函数（配合动画模式）", "parametric": true}
+  ]
+}
